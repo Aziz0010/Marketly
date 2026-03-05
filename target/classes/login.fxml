@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" alignment="CENTER" spacing="20" stylesheets="@styles.css" fx:controller="Application.LoginController">
+   <padding><Insets top="40" right="40" bottom="40" left="40"/></padding>
+   <Label text="%login.title" styleClass="login-title"/>
+   <Label text="%login.subtitle" styleClass="login-subtitle"/>
+   <HBox alignment="CENTER_RIGHT" spacing="10" style="-fx-padding: 0 0 10 0;">
+      <Label text="%label.language"/>
+      <ComboBox fx:id="languageCombo" prefWidth="160" onAction="#handleLanguageChange"/>
+   </HBox>
+   <Label fx:id="errorLabel" text="" wrapText="true" maxWidth="300"/>
+   <VBox styleClass="form-container" spacing="12" alignment="CENTER">
+      <GridPane hgap="15" vgap="12">
+         <columnConstraints>
+            <ColumnConstraints minWidth="120" prefWidth="120"/>
+            <ColumnConstraints minWidth="250" prefWidth="250"/>
+         </columnConstraints>
+         <Label text="%login.username" styleClass="field-label" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+         <TextField fx:id="usernameField" styleClass="text-input" promptText="%login.usernamePrompt" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+         <Label text="%login.password" styleClass="field-label" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+         <PasswordField fx:id="passwordField" styleClass="text-input" promptText="%login.passwordPrompt" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+      </GridPane>
+      <HBox spacing="10" alignment="CENTER">
+         <Button fx:id="loginButton" onAction="#handleLogin" text="%login.button" styleClass="btn-primary"/>
+      </HBox>
+      <Hyperlink fx:id="registerLink" onAction="#handleGoToRegister" text="%login.registerLink"/>
+   </VBox>
+</VBox>

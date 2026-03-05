@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@styles.css" fx:controller="Application.SubCategoryControllerClient">
+   <padding><Insets bottom="15" left="15" right="15" top="15"/></padding>
+   <Label text="%subcategory.title" styleClass="form-title"/>
+   <Label text="%subcategory.subtitle" styleClass="info-label"/>
+   <TableView fx:id="tableView" VBox.vgrow="ALWAYS">
+      <columns>
+         <TableColumn fx:id="idCol" prefWidth="80" text="%subcategory.col.id"/>
+         <TableColumn fx:id="nameCol" prefWidth="250" text="%subcategory.col.name"/>
+         <TableColumn fx:id="categoryCol" prefWidth="200" text="%subcategory.col.category"/>
+      </columns>
+   </TableView>
+   <Label fx:id="messageLabel" text=""/>
+</VBox>

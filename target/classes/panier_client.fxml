@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@styles.css" fx:controller="Application.PanierControllerClient">
+   <padding><Insets bottom="15" left="15" right="15" top="15"/></padding>
+   <Label text="%cart.title" styleClass="form-title"/>
+   <Label text="%cart.subtitle" styleClass="info-label"/>
+   <TableView fx:id="tableView" VBox.vgrow="ALWAYS">
+      <columns>
+         <TableColumn fx:id="productCol" prefWidth="280" text="%product.col.name"/>
+         <TableColumn fx:id="quantityCol" prefWidth="120" text="%cart.quantity"/>
+         <TableColumn fx:id="priceCol" prefWidth="120" text="%product.col.price"/>
+      </columns>
+   </TableView>
+   <HBox spacing="10" alignment="CENTER_LEFT">
+      <Label text="%cart.quantity"/>
+      <TextField fx:id="editQuantityField" prefWidth="80" promptText="1"/>
+      <Button text="%cart.update" onAction="#handleUpdateQuantity" styleClass="btn-secondary"/>
+      <Region HBox.hgrow="ALWAYS"/>
+      <Label text="%cart.totalLabel"/>
+      <Label fx:id="totalLabel"/>
+      <Button text="%cart.checkout" onAction="#handleCheckout" styleClass="btn-primary"/>
+      <Button text="%cart.remove" onAction="#handleRemove" styleClass="btn-danger"/>
+   </HBox>
+   <Label fx:id="messageLabel" text=""/>
+</VBox>

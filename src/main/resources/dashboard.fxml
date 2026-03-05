@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="20" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@styles.css" fx:controller="Application.DashboardControllerFXML">
+   <padding><Insets bottom="20" left="20" right="20" top="20"/></padding>
+   <Label text="%dashboard.title" styleClass="form-title"/>
+   <VBox styleClass="dashboard-container" spacing="10">
+      <GridPane hgap="15" vgap="10" styleClass="dashboard-grid">
+         <columnConstraints>
+            <ColumnConstraints percentWidth="20"/>
+            <ColumnConstraints percentWidth="20"/>
+            <ColumnConstraints percentWidth="20"/>
+            <ColumnConstraints percentWidth="20"/>
+            <ColumnConstraints percentWidth="20"/>
+         </columnConstraints>
+         <VBox styleClass="dashboard-card" alignment="CENTER" GridPane.columnIndex="0" GridPane.rowIndex="0">
+            <Label text="%dashboard.totalUsers" styleClass="dashboard-label"/>
+            <Label fx:id="totalUsersLabel" text="0" styleClass="dashboard-value"/>
+         </VBox>
+         <VBox styleClass="dashboard-card" alignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="0">
+            <Label text="%dashboard.clients" styleClass="dashboard-label"/>
+            <Label fx:id="clientsLabel" text="0" styleClass="dashboard-value"/>
+         </VBox>
+         <VBox styleClass="dashboard-card" alignment="CENTER" GridPane.columnIndex="2" GridPane.rowIndex="0">
+            <Label text="%dashboard.admins" styleClass="dashboard-label"/>
+            <Label fx:id="adminsLabel" text="0" styleClass="dashboard-value"/>
+         </VBox>
+         <VBox styleClass="dashboard-card" alignment="CENTER" GridPane.columnIndex="3" GridPane.rowIndex="0">
+            <Label text="%dashboard.newThisMonth" styleClass="dashboard-label"/>
+            <Label fx:id="newThisMonthLabel" text="0" styleClass="dashboard-value"/>
+         </VBox>
+         <VBox styleClass="dashboard-card" alignment="CENTER" GridPane.columnIndex="4" GridPane.rowIndex="0">
+            <Label text="%dashboard.activeToday" styleClass="dashboard-label"/>
+            <Label fx:id="activeTodayLabel" text="0" styleClass="dashboard-value"/>
+         </VBox>
+      </GridPane>
+   </VBox>
+</VBox>

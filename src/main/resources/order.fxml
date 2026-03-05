@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@styles.css" fx:controller="Application.OrderControllerFXML">
+   <padding><Insets bottom="15" left="15" right="15" top="15"/></padding>
+   <Label text="%admin.order.title" styleClass="form-title"/>
+   <HBox spacing="10" alignment="CENTER_LEFT">
+      <Button fx:id="acceptButton" onAction="#handleAcceptOrder" text="%admin.order.accept" styleClass="btn-success"/>
+      <Button fx:id="refreshButton" onAction="#handleRefresh" text="%common.refresh" styleClass="btn-secondary"/>
+   </HBox>
+   <Label fx:id="messageLabel" text=""/>
+   <TableView fx:id="tableView" VBox.vgrow="ALWAYS">
+      <columns>
+         <TableColumn fx:id="idCol" prefWidth="80" text="%common.id"/>
+         <TableColumn fx:id="customerCol" prefWidth="200" text="%admin.order.customer"/>
+         <TableColumn fx:id="totalCol" prefWidth="100" text="%admin.order.total"/>
+         <TableColumn fx:id="dateCol" prefWidth="180" text="%admin.order.date"/>
+         <TableColumn fx:id="statusCol" prefWidth="120" text="%admin.order.status"/>
+      </columns>
+   </TableView>
+</VBox>
